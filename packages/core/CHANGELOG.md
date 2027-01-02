@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.21.2](https://github.com/k1LoW/kakitori/compare/packages/core/v0.21.1...packages/core/v0.21.2) - 2027-01-02
+
+### Dependency Updates ⬆️
+- chore(deps-dev): bump vite from 6.4.5 to 6.4.6 in /site by @dependabot[bot] in https://github.com/k1LoW/kakitori/pull/154
+### Other Changes
+- chore(deps-dev): bump happy-dom from 20.9.0 to 21.0.4 in /packages/core by @k1LoW in https://github.com/k1LoW/kakitori/pull/151
+- chore(deps-dev): update pnpm-lock.yaml for vite 6.4.6 by @k1LoW in https://github.com/k1LoW/kakitori/pull/155
+
 ## [v0.21.1](https://github.com/k1LoW/kakitori/compare/packages/core/v0.21.0...packages/core/v0.21.1) - 2026-11-18
 
 ### Dependency Updates ⬆️
